@@ -1,59 +1,66 @@
-<div align="center" style="background-color: black; padding: 20px; border-radius: 10px;">
-  <img src="./Img/BannerIvoPinela2024.png" alt="Welcome Banner" style="width: 100%; max-width: 1000px; border-radius: 10px;" />
+<div align="center">
 
-  <h1 style="color: white; font-family: 'Arial', sans-serif; margin-top: 20px;">💫 About Me</h1>
-  <p style="color: lightgray; font-size: 16px; line-height: 1.5;">
-    I am a recent Computer Engineering graduate, currently working as an Embedded Systems Engineer.<br>
-    I am honored to serve as a guest lecturer at Cetesp at polytech institute Guarda, teaching a course on Data Analysis for the Database II class.<br> 
-    I have a strong interest in microcontrollers, learning new programming languages, and exploring databases.<br> 
-    Im excited to take on new challenges that allow me to apply my technical skills, continuously learn, and contribute to innovative solutions in the tech world.
-  </p>
+<img src="./assets/hero.svg" width="100%" alt="Ivo Pinela - Automotive, Simulation, Embedded, Security" />
 
-  ## 🌐 Socials
-  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ivo_pinela/?next=%2F&hl=pt) 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ivo-pinela/) 
-  [![Gmail](https://img.shields.io/badge/Gmail-%23D44638.svg?logo=gmail&logoColor=white)](mailto:pinelaivo10@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=700&lines=Building+digital+twins+for+automotive+radar;Android+Automotive+%26+IoT+software+engineer;Guest+lecturer+in+Python+programming;From+ESP32+sensors+to+in-vehicle+apps" alt="Typing animation" />
 
-  ## 💻 Tech Stack
-  <p align="center">
-    <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-    <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  </p>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f0ff)](https://linkedin.com/in/ivo-pinela/)
+[![Gmail](https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00f0ff)](mailto:pinelaivo10@gmail.com)
 
-  ## 📊 GitHub Stats
-  <div align="center">
-    <table>
-      <tr>
-        <td>
-          <img src="https://github-readme-stats.vercel.app/api?username=IvoPinela&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-        </td>
-        <td>
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=IvoPinela&theme=dark&hide_border=false" alt="GitHub Streak" />
-        </td>
-      </tr>
-      <tr>
-        <td colspan="2" align="center">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IvoPinela&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-        </td>
-      </tr>
-    </table>
-  </div>
+</div>
 
-  ## ✍️ Inspiring Quote
-  <div align="center" style="background-color: #222; padding: 10px; border-radius: 5px;">
-    <p style="color: lightblue; font-size: 20px;"><strong>“Imagination is more important than knowledge. Knowledge is limited. Imagination encircles the world.”</strong></p>
-    <p style="color: gray;"><em>– Albert Einstein</em></p>
-  </div>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-  ## 🔝 Top Contributed Repo
-  ![](https://github-contributor-stats.vercel.app/api?username=IvoPinela&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## `> whoami`
 
-  <br>
+```yaml
+name: Ivo Pinela
+background: Computer Engineering
+now:
+  - Radar simulation on a Digital Twin (CARLA + Python)
+  - Guest Lecturer, Introduction to Programming @ Universidade Politécnica da Guarda
+before:
+  - Android Automotive Software Engineer (IVI / AAOS)
+  - IoT Software Engineer (monitoring platforms)
+interests: [automotive, cybersecurity, embedded systems, databases]
+off_duty: basketball
+```
 
-  ### ⚡ Fun Fact
-  <p style="color: lightgray; font-size: 14px;">I love experimenting with new technologies and learning how they work behind the scenes.</p>
-  <p>I'm a huge basketball fan</p>
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> featured_projects`
+
+<div align="center">
+
+<a href="https://github.com/IvoPinela/aaos-security-auditor"><img src="./assets/card-aaos.svg" width="49%" alt="AAOS SECURITY AUDITOR" /></a>
+<a href="https://github.com/IvoPinela/pki-automation-hsts-hardening"><img src="./assets/card-pki.svg" width="49%" alt="PKI &amp; HSTS HARDENING" /></a>
+<a href="https://github.com/IvoPinela/ESP32-SmartHomeAuto"><img src="./assets/card-home.svg" width="49%" alt="ESP32 SMART HOME AUTO" /></a>
+<a href="https://github.com/IvoPinela/OPENCV_DETECTION_VINES"><img src="./assets/card-vines.svg" width="49%" alt="VINEYARD DETECTION" /></a>
+<a href="https://github.com/IvoPinela/Java3DIndustrie"><img src="./assets/card-java3d.svg" width="49%" alt="JAVA 3D INDUSTRY SCENE" /></a>
+<a href="https://github.com/IvoPinela/HeadlineNow"><img src="./assets/card-news.svg" width="49%" alt="HEADLINENOW" /></a>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> tech_stack`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,kotlin,java,cpp,c,androidstudio,arduino,opencv,fastapi,mysql,mongodb,git,githubactions,linux&perline=7&theme=dark" alt="Python, Kotlin, Java, C++, C, Android Studio, Arduino, OpenCV, FastAPI, MySQL, MongoDB, Git, GitHub Actions, Linux" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> activity`
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=IvoPinela&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IvoPinela&bg_color=0d1117&color=00f0ff&line=00f0ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00f0ff,50:0b3d91,100:0d1117" width="100%" alt="" />
 
 </div>
