@@ -51,15 +51,7 @@ off_duty: basketball
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## `> activity`
-
 <div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=IvoPinela&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IvoPinela&bg_color=0d1117&color=00f0ff&line=00f0ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00f0ff,50:0b3d91,100:0d1117" width="100%" alt="" />
 
