@@ -11,39 +11,47 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> whoami`
+## `> about_me`
 
-```yaml
-name: Ivo Pinela
-background: Computer Engineering
-next: Back to Android Automotive (January 2027)
-now:
-  - Radar simulation on a Digital Twin (CARLA + Python)
-  - Guest Lecturer, Introduction to Programming @ Universidade Politécnica da Guarda
-before:
-  - Android Automotive Software Engineer (IVI / AAOS)
-  - IoT Software Engineer (monitoring platforms)
-interests: [automotive, cybersecurity, embedded systems, databases]
-off_duty: basketball
-```
+I'm a Computer Engineer who likes to understand how things work behind the scenes and then build them. My path started close to the hardware, with microcontrollers and databases, moved through IoT platforms and now runs mostly through the **automotive** world: in-vehicle apps with **Android Automotive** and **radar simulation** on a digital twin.
+
+Alongside engineering, I **teach** programming and databases at Universidade Politécnica da Guarda. Explaining a concept to someone else is one of the best ways I know to master it.
+
+- 🚗 **Currently:** radar simulation with CARLA and Python, and teaching Introduction to Programming
+- 🎯 **Next:** back to Android Automotive in January 2027
+- 🔭 **Interests:** automotive software, cybersecurity, embedded systems, IoT, computer vision and 3D
+- 🏀 **Off the keyboard:** huge basketball fan
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> automotive`
+## `> journey`
+
+<img src="./assets/journey.svg" width="100%" alt="2024 Computer Engineering graduate; 2024-2025 Guest Lecturer; 2025-2026 IoT Software Engineer; 2026 Android Automotive Software Engineer; 2026-2027 Radar Simulation and Teaching; January 2027 back to Android Automotive" />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> areas_and_technologies`
 
 <img src="./assets/cockpit.svg" width="100%" alt="Animated Android Automotive cockpit with media player and navigation" />
 
-<img src="./assets/automotive.svg" width="100%" alt="Animated radar simulation: a car detects another vehicle, with multipath reflection" />
+| Area | What I do | Technologies |
+| :--- | :--- | :--- |
+| 🚗 **Automotive** | In-vehicle infotainment, media and scalable UI | Android Automotive OS, Kotlin, Java |
+| 🛰️ **Simulation** | Radar modelling on a digital twin: RCS, polarization, multipath, range-Doppler | CARLA, Python |
+| 🛡️ **Cybersecurity** | Static analysis of automotive apps, PKI and server hardening | OWASP MASVS, CWE, TLS, X.509 |
+| 📡 **IoT & Embedded** | Sensors, monitoring platforms, dashboards and device control | ESP32, C++, MQTT, HTML/CSS/JS |
+| 🗄️ **Data** | Data modelling, querying and persistence | MySQL, MongoDB, SQLite |
+| 🎓 **Teaching** | Programming and databases in higher education | Python, OOP, data structures |
 
-| Area | What I work on |
-| :--- | :--- |
-| 🛰️ **Radar simulation** | Digital twin in CARLA: scenarios, materials, RCS, polarization, multipath, range-Doppler and azimuth |
-| 📱 **Android Automotive** | In-vehicle infotainment: media player, background media sessions and scalable UI |
-| 🛡️ **Automotive security** | [Static analysis of AAOS apps](https://github.com/IvoPinela/aaos-security-auditor), mapped to OWASP MASVS and CWE |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,kotlin,java,cpp,c,androidstudio,arduino,opencv,fastapi,mysql,mongodb,git,githubactions,linux&perline=7&theme=dark" alt="Python, Kotlin, Java, C++, C, Android Studio, Arduino, OpenCV, FastAPI, MySQL, MongoDB, Git, GitHub Actions, Linux" />
+
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> featured_projects`
+## `> projects`
 
 <div align="center">
 
@@ -56,21 +64,15 @@ off_duty: basketball
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+**More from the lab**
 
-## `> teaching`
-
-<img src="./assets/teaching.svg" width="100%" alt="Teaching: Database II, Programming in Python and Introduction to Programming" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## `> tech_stack`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,kotlin,java,cpp,c,androidstudio,arduino,opencv,fastapi,mysql,mongodb,git,githubactions,linux&perline=7&theme=dark" alt="Python, Kotlin, Java, C++, C, Android Studio, Arduino, OpenCV, FastAPI, MySQL, MongoDB, Git, GitHub Actions, Linux" />
-
-</div>
+| Project | Area |
+| :--- | :--- |
+| [ESP32 temperature and humidity over Bluetooth](https://github.com/IvoPinela/ESP32_DHT11_Bluetooth) | Embedded |
+| [Web services with XML and SOAP](https://github.com/IvoPinela/WebServiceXML_ServiceTabuada) | Distributed systems |
+| [Sneaker catalogue Android app](https://github.com/IvoPinela/Sapatilhas) | Mobile |
+| [2D graphics dashboard in Java](https://github.com/IvoPinela/DasboardJava) | Computer graphics |
+| [C-Cord, secure real-time chat (team project)](https://github.com/IvoPinela/C-Cord) | Networks and security |
 
 <div align="center">
 
