@@ -11,6 +11,8 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<img src="./assets/boot.svg" width="100%" alt="Boot sequence listing Ivo's areas" />
+
 ## `> about_me`
 
 I'm a Computer Engineer who likes to understand how things work behind the scenes and then build them. My path started close to the hardware, with microcontrollers and databases, moved through IoT platforms and now runs mostly through the **automotive** world: in-vehicle apps with **Android Automotive** and **radar simulation** on a digital twin.
@@ -31,9 +33,25 @@ I'm currently taking a **Master's degree in Cybersecurity**. It connects directl
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> what_i_bring`
+## `> terminal`
 
-<img src="./assets/pillars.svg" width="100%" alt="Build in-vehicle apps, secure systems, connect sensors and teach" />
+<img src="./assets/terminal.svg" width="100%" alt="Terminal session describing Ivo" />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> ivo.kt`
+
+```kotlin
+class IvoPinela : ComputerEngineer(), Lecturer {
+    val studying = "MSc in Cybersecurity"
+    val areas = listOf("Automotive", "Security", "Embedded & IoT", "Simulation")
+    val languages = listOf("Kotlin", "Python", "Java", "C++", "C")
+
+    override fun teach() = "Introduction to Programming"
+
+    fun next() = "Android Automotive, January 2027"
+}
+```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -86,6 +104,14 @@ I'm currently taking a **Master's degree in Cybersecurity**. It connects directl
 | [Sneaker catalogue Android app](https://github.com/IvoPinela/Sapatilhas) | Mobile |
 | [2D graphics dashboard in Java](https://github.com/IvoPinela/DasboardJava) | Computer graphics |
 | [C-Cord, secure real-time chat (team project)](https://github.com/IvoPinela/C-Cord) | Networks and security |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> contributions`
+
+<img src="./assets/snake.svg" width="100%" alt="Snake eating the contribution calendar" />
+
+<img src="./assets/matrix.svg" width="100%" alt="Matrix rain: stay curious" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
