@@ -24,6 +24,12 @@ Alongside engineering, I **teach** programming and databases at Universidade Pol
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## `> what_i_bring`
+
+<img src="./assets/pillars.svg" width="100%" alt="Build in-vehicle apps, secure systems, connect sensors and teach" />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## `> journey`
 
 <img src="./assets/journey.svg" width="100%" alt="2024 Computer Engineering graduate; 2024-2025 Guest Lecturer; 2025-2026 IoT Software Engineer; 2026 Android Automotive Software Engineer; 2026-2027 Radar Simulation and Teaching; January 2027 back to Android Automotive" />
@@ -73,6 +79,12 @@ Alongside engineering, I **teach** programming and databases at Universidade Pol
 | [Sneaker catalogue Android app](https://github.com/IvoPinela/Sapatilhas) | Mobile |
 | [2D graphics dashboard in Java](https://github.com/IvoPinela/DasboardJava) | Computer graphics |
 | [C-Cord, secure real-time chat (team project)](https://github.com/IvoPinela/C-Cord) | Networks and security |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> lets_talk`
+
+Always happy to talk about **Android Automotive**, **automotive cybersecurity**, **IoT** or **teaching programming**. Reach me on [LinkedIn](https://linkedin.com/in/ivo-pinela/).
 
 <div align="center">
 
