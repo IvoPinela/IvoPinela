@@ -18,9 +18,16 @@ I'm a Computer Engineer who likes to understand how things work behind the scene
 Alongside engineering, I **teach** programming and databases at Universidade Politécnica da Guarda. Explaining a concept to someone else is one of the best ways I know to master it.
 
 - 🚗 **Currently:** radar simulation with CARLA and Python, and teaching Introduction to Programming
+- 🔐 **Studying:** MSc in Cybersecurity (in progress)
 - 🎯 **Next:** back to Android Automotive in January 2027
 - 🔭 **Interests:** automotive software, cybersecurity, embedded systems, IoT, computer vision and 3D
 - 🏀 **Off the keyboard:** huge basketball fan
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> research_and_studies`
+
+I'm currently taking a **Master's degree in Cybersecurity**. It connects directly with my engineering work, especially **automotive security**: the [AAOS Security Auditor](https://github.com/IvoPinela/aaos-security-auditor) applies static analysis to Android Automotive apps.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
