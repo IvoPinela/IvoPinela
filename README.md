@@ -86,6 +86,7 @@ class IvoPinela : ComputerEngineer(), Lecturer {
 
 <div align="center">
 
+<img src="./assets/card-bastion.svg" width="99%" alt="BASTION: house renovation manager with budgets, VAT and invoices, an Android app, an API and a home network scanner. Private, in development." />
 <a href="https://github.com/IvoPinela/aaos-security-auditor"><img src="./assets/card-aaos.svg" width="49%" alt="AAOS SECURITY AUDITOR" /></a>
 <a href="https://github.com/IvoPinela/pki-automation-hsts-hardening"><img src="./assets/card-pki.svg" width="49%" alt="PKI &amp; HSTS HARDENING" /></a>
 <a href="https://github.com/IvoPinela/ESP32-SmartHomeAuto"><img src="./assets/card-home.svg" width="49%" alt="ESP32 SMART HOME AUTO" /></a>
